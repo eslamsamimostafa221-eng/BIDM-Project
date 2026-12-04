@@ -9,3 +9,4 @@ venv/
 Thumbs.db
 ~$*
 02_data/raw/
+02_data/cleaned/fact_*.csv
