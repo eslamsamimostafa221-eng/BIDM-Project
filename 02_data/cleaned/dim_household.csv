@@ -1,0 +1,2501 @@
+household_key,age_desc,marital_status_code,income_desc,homeowner_desc,hh_comp_desc,household_size_desc,kid_category_desc,campaigns_count,coupons_redeemed
+1,65+,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,8,5
+2,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+3,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+4,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+5,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+6,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+7,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+8,25-34,U,25-34K,Unknown,2 Adults Kids,3,1,10,1
+9,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+10,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+11,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+12,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+13,25-34,U,75-99K,Homeowner,2 Adults Kids,4,2,10,21
+14,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,3
+15,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+16,45-54,B,50-74K,Homeowner,Single Female,1,None/Unknown,2,0
+17,65+,B,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+18,45-54,A,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,4,8
+19,35-44,B,15-24K,Unknown,Single Female,1,None/Unknown,9,1
+20,25-34,A,75-99K,Renter,2 Adults No Kids,2,None/Unknown,7,0
+21,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+22,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,8,25
+23,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+24,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+25,35-44,U,50-74K,Unknown,Unknown,1,None/Unknown,4,0
+26,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+27,45-54,U,25-34K,Probable Renter,Single Female,1,None/Unknown,7,0
+28,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+29,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,1
+30,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+31,35-44,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,2,2
+32,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+33,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+34,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+35,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+36,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+37,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+38,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+39,35-44,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+40,45-54,U,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,11,14
+41,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+42,65+,U,50-74K,Unknown,Single Male,1,None/Unknown,3,0
+43,35-44,B,15-24K,Homeowner,2 Adults Kids,5+,3+,5,0
+44,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+45,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+46,45-54,A,150-174K,Homeowner,2 Adults Kids,5+,3+,9,2
+47,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+48,19-24,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+49,35-44,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+50,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+51,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+52,45-54,B,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+53,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+54,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+55,65+,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+56,55-64,A,100-124K,Homeowner,2 Adults Kids,4,2,2,2
+57,45-54,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+58,25-34,A,150-174K,Homeowner,2 Adults Kids,4,2,10,7
+59,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+60,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+61,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+62,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+63,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+64,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+65,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+66,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+67,45-54,A,Under 15K,Homeowner,2 Adults Kids,5+,3+,8,33
+68,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,1
+69,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+70,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+71,35-44,A,25-34K,Homeowner,Single Female,2,None/Unknown,2,0
+72,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+73,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+74,65+,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+75,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+76,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+77,35-44,A,100-124K,Homeowner,2 Adults Kids,5+,3+,2,1
+78,55-64,U,25-34K,Unknown,Single Male,1,None/Unknown,5,0
+79,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,1
+80,45-54,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,2,1
+81,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+82,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+83,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+84,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+85,25-34,U,35-49K,Unknown,Single Male,1,None/Unknown,8,0
+86,65+,B,35-49K,Homeowner,Single Male,1,None/Unknown,2,0
+87,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+88,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,12,7
+89,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+90,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+91,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+92,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+93,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,12,8
+94,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+95,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+96,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+97,45-54,U,75-99K,Unknown,Single Female,1,None/Unknown,4,0
+98,35-44,U,35-49K,Unknown,1 Adult Kids,2,1,2,0
+99,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,4
+100,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+101,45-54,A,Under 15K,Homeowner,2 Adults Kids,4,2,5,5
+102,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+103,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+104,35-44,A,35-49K,Homeowner,2 Adults Kids,5+,3+,8,4
+105,25-34,B,Under 15K,Homeowner,1 Adult Kids,3,2,8,8
+106,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+107,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+108,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+109,25-34,A,15-24K,Homeowner,Single Female,2,None/Unknown,4,0
+110,25-34,U,35-49K,Homeowner,Single Female,1,None/Unknown,4,0
+111,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+112,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+113,35-44,A,125-149K,Homeowner,2 Adults Kids,4,2,11,2
+114,25-34,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+115,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,19
+116,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+117,65+,B,35-49K,Probable Owner,2 Adults No Kids,2,None/Unknown,7,7
+118,45-54,B,35-49K,Homeowner,Single Female,1,None/Unknown,5,0
+119,45-54,U,125-149K,Unknown,Single Male,1,None/Unknown,2,0
+120,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+121,45-54,U,25-34K,Unknown,2 Adults Kids,3,1,3,0
+122,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+123,45-54,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+124,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+125,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,2
+126,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+127,45-54,U,25-34K,Unknown,Single Female,1,None/Unknown,4,4
+128,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+129,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+130,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+131,45-54,U,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,7,0
+132,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+133,45-54,A,Under 15K,Homeowner,Single Male,2,None/Unknown,4,0
+134,55-64,A,25-34K,Homeowner,Single Female,2,None/Unknown,6,0
+135,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+136,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,3,0
+137,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+138,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+139,35-44,B,75-99K,Homeowner,Single Male,1,None/Unknown,2,9
+140,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+141,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+142,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+143,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,3
+144,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+145,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+146,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+147,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+148,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+149,45-54,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+150,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+151,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+152,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+153,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+154,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+155,35-44,B,50-74K,Homeowner,2 Adults Kids,3,1,2,0
+156,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,2
+157,19-24,U,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+158,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,4,1
+159,45-54,U,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,0,0
+160,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+161,19-24,A,75-99K,Unknown,2 Adults Kids,3,1,3,0
+162,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+163,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+164,45-54,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,4,6
+165,55-64,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,7,2
+166,25-34,A,50-74K,Homeowner,2 Adults Kids,3,1,2,0
+167,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+168,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+169,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+170,25-34,A,100-124K,Homeowner,2 Adults Kids,4,2,0,0
+171,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+172,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+173,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+174,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+175,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+176,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+177,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+178,25-34,A,25-34K,Homeowner,1 Adult Kids,5+,3+,0,0
+179,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+180,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+181,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+182,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+183,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+184,45-54,U,25-34K,Unknown,Single Male,1,None/Unknown,5,4
+185,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+186,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+187,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+188,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+189,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+190,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+191,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+192,45-54,A,35-49K,Homeowner,Single Male,2,None/Unknown,5,2
+193,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+194,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+195,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+196,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,5
+197,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+198,35-44,A,Under 15K,Homeowner,2 Adults Kids,3,1,10,0
+199,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+200,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+201,45-54,A,15-24K,Homeowner,2 Adults Kids,5+,3+,0,0
+202,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+203,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+204,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+205,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+206,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+207,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+208,45-54,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,8,6
+209,45-54,U,25-34K,Homeowner,2 Adults Kids,3,1,5,0
+210,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+211,65+,A,35-49K,Homeowner,Single Female,2,None/Unknown,2,0
+212,35-44,U,Under 15K,Unknown,Single Female,1,None/Unknown,5,0
+213,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+214,55-64,B,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,4,1
+215,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,2
+216,35-44,U,50-74K,Homeowner,Unknown,1,None/Unknown,2,0
+217,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+218,45-54,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+219,55-64,A,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+220,45-54,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+221,65+,U,15-24K,Unknown,Unknown,1,None/Unknown,3,0
+222,35-44,A,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,3,1
+223,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+224,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+225,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+226,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+227,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+228,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+229,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+230,25-34,U,25-34K,Unknown,Single Female,1,None/Unknown,4,0
+231,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+232,35-44,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,7,1
+233,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+234,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+235,35-44,A,250K+,Homeowner,2 Adults Kids,5+,3+,7,0
+236,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+237,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+238,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+239,45-54,U,50-74K,Renter,Unknown,1,None/Unknown,9,14
+240,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+241,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+242,45-54,A,75-99K,Homeowner,2 Adults Kids,5+,3+,5,0
+243,65+,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,7,4
+244,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+245,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+246,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+247,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+248,35-44,A,125-149K,Homeowner,2 Adults Kids,4,2,3,6
+249,35-44,A,Under 15K,Renter,Unknown,3,1,3,1
+250,45-54,A,75-99K,Homeowner,1 Adult Kids,4,2,0,0
+251,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,2
+252,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+253,45-54,U,Under 15K,Unknown,Single Female,1,None/Unknown,7,0
+254,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+255,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+256,25-34,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,12,33
+257,25-34,U,25-34K,Unknown,1 Adult Kids,3,2,3,0
+258,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+259,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+260,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+261,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+262,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,1
+263,45-54,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,6,0
+264,45-54,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+265,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+266,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+267,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+268,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+269,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+270,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+271,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+272,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+273,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+274,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+275,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+276,35-44,U,35-49K,Unknown,Single Male,1,None/Unknown,6,1
+277,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+278,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+279,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,1
+280,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+281,35-44,B,50-74K,Homeowner,Single Female,1,None/Unknown,5,0
+282,45-54,U,35-49K,Unknown,Single Female,1,None/Unknown,5,6
+283,25-34,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,7,3
+284,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+285,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+286,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+287,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+288,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+289,45-54,B,100-124K,Homeowner,Single Male,1,None/Unknown,5,0
+290,25-34,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,8,0
+291,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+292,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+293,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+294,25-34,A,50-74K,Homeowner,2 Adults Kids,4,2,10,10
+295,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+296,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+297,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+298,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+299,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+300,55-64,A,Under 15K,Unknown,Single Female,2,None/Unknown,6,0
+301,35-44,A,35-49K,Homeowner,2 Adults Kids,4,2,8,0
+302,45-54,U,35-49K,Homeowner,2 Adults Kids,3,1,1,0
+303,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+304,25-34,U,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,9,0
+305,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,2
+306,19-24,U,35-49K,Homeowner,2 Adults Kids,4,2,4,4
+307,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,2
+308,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+309,25-34,A,75-99K,Homeowner,Single Male,2,None/Unknown,0,0
+310,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+311,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+312,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+313,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+314,45-54,U,75-99K,Homeowner,2 Adults Kids,3,1,1,0
+315,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+316,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+317,45-54,A,75-99K,Homeowner,Single Male,2,None/Unknown,6,0
+318,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,3
+319,45-54,U,35-49K,Homeowner,1 Adult Kids,4,3+,5,0
+320,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+321,45-54,A,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,7,2
+322,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+323,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+324,45-54,U,50-74K,Unknown,Single Female,1,None/Unknown,7,1
+325,35-44,A,75-99K,Homeowner,2 Adults Kids,4,2,0,0
+326,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+327,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+328,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+329,25-34,U,75-99K,Unknown,Single Female,1,None/Unknown,6,0
+330,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+331,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+332,35-44,A,125-149K,Homeowner,2 Adults Kids,5+,3+,7,0
+333,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+334,45-54,A,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,8,6
+335,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+336,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+337,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+338,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+339,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+340,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+341,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+342,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+343,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+344,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+345,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,1
+346,65+,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,3,1
+347,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+348,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+349,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+350,45-54,A,50-74K,Homeowner,1 Adult Kids,4,2,5,0
+351,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,7,3
+352,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+353,45-54,A,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,3,2
+354,25-34,A,35-49K,Homeowner,2 Adults Kids,5+,3+,7,3
+355,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+356,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+357,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+358,35-44,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+359,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+360,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+361,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,10,6
+362,65+,U,50-74K,Unknown,Single Male,1,None/Unknown,3,2
+363,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+364,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+365,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+366,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+367,55-64,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,9,35
+368,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+369,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+370,65+,U,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,1,0
+371,35-44,A,75-99K,Homeowner,2 Adults Kids,3,1,12,0
+372,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+373,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+374,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+375,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+376,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+377,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+378,55-64,A,50-74K,Homeowner,Single Female,2,None/Unknown,5,9
+379,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+380,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+381,25-34,B,35-49K,Homeowner,1 Adult Kids,2,1,5,0
+382,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+383,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,4,1
+384,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+385,25-34,A,50-74K,Homeowner,2 Adults Kids,5+,3+,0,0
+386,35-44,B,25-34K,Probable Owner,Single Female,1,None/Unknown,5,0
+387,25-34,B,50-74K,Homeowner,Single Female,1,None/Unknown,3,1
+388,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+389,35-44,U,150-174K,Probable Owner,Single Female,1,None/Unknown,10,23
+390,45-54,B,25-34K,Renter,Single Female,1,None/Unknown,3,0
+391,65+,B,25-34K,Unknown,Single Female,1,None/Unknown,2,0
+392,35-44,A,250K+,Homeowner,2 Adults Kids,3,1,8,0
+393,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+394,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+395,35-44,U,25-34K,Unknown,Single Male,1,None/Unknown,0,0
+396,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+397,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,7
+398,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+399,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+400,35-44,A,150-174K,Homeowner,2 Adults Kids,3,1,3,4
+401,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+402,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+403,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+404,25-34,A,25-34K,Unknown,Unknown,2,None/Unknown,8,0
+405,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+406,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+407,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+408,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+409,19-24,B,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+410,55-64,A,35-49K,Homeowner,2 Adults Kids,5+,3+,1,0
+411,35-44,U,Under 15K,Unknown,2 Adults No Kids,2,None/Unknown,5,0
+412,65+,A,15-24K,Homeowner,Single Female,2,None/Unknown,4,4
+413,45-54,U,100-124K,Unknown,Unknown,1,None/Unknown,8,2
+414,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+415,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+416,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+417,45-54,A,35-49K,Unknown,Single Female,2,None/Unknown,0,0
+418,35-44,U,35-49K,Unknown,2 Adults Kids,3,1,11,0
+419,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+420,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+421,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,1
+422,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+423,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+424,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+425,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+426,45-54,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,3,11
+427,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+428,19-24,U,50-74K,Probable Owner,2 Adults No Kids,2,None/Unknown,5,0
+429,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+430,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+431,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+432,19-24,U,25-34K,Unknown,Single Female,1,None/Unknown,2,0
+433,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+434,35-44,A,15-24K,Homeowner,2 Adults Kids,3,1,9,0
+435,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+436,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+437,25-34,A,50-74K,Homeowner,2 Adults Kids,5+,3+,8,2
+438,35-44,A,50-74K,Probable Owner,2 Adults No Kids,2,None/Unknown,2,2
+439,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+440,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+441,45-54,B,50-74K,Homeowner,Single Female,1,None/Unknown,1,0
+442,25-34,U,15-24K,Unknown,1 Adult Kids,2,1,2,0
+443,45-54,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,4,2
+444,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+445,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+446,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+447,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+448,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+449,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+450,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+451,25-34,B,Under 15K,Renter,2 Adults No Kids,2,None/Unknown,3,0
+452,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+453,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+454,55-64,U,35-49K,Unknown,Single Male,1,None/Unknown,8,1
+455,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+456,19-24,B,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,10,0
+457,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+458,55-64,A,35-49K,Homeowner,Single Female,2,None/Unknown,5,4
+459,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+460,65+,B,25-34K,Homeowner,Single Female,1,None/Unknown,4,1
+461,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+462,65+,U,100-124K,Unknown,Single Male,1,None/Unknown,1,0
+463,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+464,65+,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,10,10
+465,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+466,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+467,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+468,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+469,45-54,U,75-99K,Probable Owner,Single Female,1,None/Unknown,6,5
+470,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+471,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+472,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,11
+473,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,2,3
+474,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+475,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+476,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+477,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+478,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+479,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+480,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+481,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+482,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+483,45-54,U,35-49K,Unknown,Single Female,1,None/Unknown,3,0
+484,25-34,U,15-24K,Unknown,2 Adults No Kids,2,None/Unknown,3,2
+485,35-44,U,25-34K,Homeowner,Single Male,1,None/Unknown,2,2
+486,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+487,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+488,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+489,55-64,U,150-174K,Unknown,Single Female,1,None/Unknown,6,0
+490,35-44,A,75-99K,Homeowner,2 Adults Kids,5+,3+,5,7
+491,45-54,A,75-99K,Unknown,Single Female,2,None/Unknown,5,0
+492,45-54,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,8,3
+493,55-64,U,50-74K,Unknown,Unknown,1,None/Unknown,5,0
+494,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+495,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+496,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+497,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+498,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+499,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+500,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+501,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+502,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+503,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,3
+504,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+505,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+506,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+507,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+508,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+509,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+510,35-44,A,250K+,Homeowner,2 Adults Kids,3,1,11,0
+511,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+512,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+513,45-54,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+514,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+515,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+516,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+517,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+518,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,5,5
+519,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+520,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+521,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+522,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+523,65+,B,35-49K,Homeowner,Single Male,1,None/Unknown,2,1
+524,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+525,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+526,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,8,0
+527,45-54,U,50-74K,Homeowner,Single Female,1,None/Unknown,3,0
+528,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+529,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+530,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+531,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+532,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+533,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+534,45-54,U,35-49K,Unknown,Single Male,1,None/Unknown,3,0
+535,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+536,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+537,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+538,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+539,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+540,25-34,B,50-74K,Homeowner,Single Female,1,None/Unknown,2,0
+541,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+542,25-34,U,35-49K,Unknown,Single Female,1,None/Unknown,2,0
+543,35-44,A,35-49K,Probable Owner,1 Adult Kids,3,1,4,0
+544,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+545,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,7
+546,45-54,U,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,3,2
+547,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+548,35-44,B,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+549,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+550,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+551,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+552,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+553,45-54,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+554,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+555,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+556,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+557,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+558,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+559,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+560,19-24,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,8,3
+561,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+562,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+563,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+564,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+565,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+566,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+567,19-24,U,25-34K,Unknown,Single Male,1,None/Unknown,4,0
+568,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+569,35-44,A,250K+,Homeowner,2 Adults Kids,3,1,7,0
+570,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+571,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+572,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+573,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,3
+574,35-44,A,75-99K,Homeowner,2 Adults Kids,3,1,9,25
+575,35-44,U,50-74K,Unknown,Single Female,1,None/Unknown,9,0
+576,55-64,A,35-49K,Homeowner,Single Male,2,None/Unknown,9,0
+577,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,1
+578,25-34,U,50-74K,Unknown,Single Male,1,None/Unknown,3,0
+579,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+580,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+581,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,1
+582,45-54,A,125-149K,Homeowner,Unknown,3,1,3,0
+583,35-44,B,15-24K,Unknown,Single Female,1,None/Unknown,6,0
+584,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+585,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+586,19-24,A,35-49K,Renter,2 Adults Kids,3,1,8,0
+587,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+588,35-44,A,50-74K,Homeowner,2 Adults Kids,5+,3+,10,22
+589,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+590,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+591,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+592,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+593,35-44,U,35-49K,Unknown,Single Male,1,None/Unknown,0,0
+594,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+595,25-34,U,35-49K,Unknown,2 Adults Kids,3,1,5,0
+596,45-54,A,15-24K,Homeowner,1 Adult Kids,3,1,4,1
+597,19-24,U,Under 15K,Unknown,1 Adult Kids,2,1,3,0
+598,35-44,B,25-34K,Unknown,Single Female,1,None/Unknown,7,0
+599,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+600,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,5
+601,35-44,A,100-124K,Homeowner,2 Adults Kids,4,2,6,0
+602,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+603,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+604,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+605,25-34,A,75-99K,Homeowner,2 Adults Kids,4,2,6,8
+606,45-54,U,35-49K,Probable Renter,Unknown,1,None/Unknown,3,0
+607,45-54,U,125-149K,Unknown,Unknown,1,None/Unknown,3,0
+608,25-34,B,25-34K,Renter,1 Adult Kids,5+,3+,7,0
+609,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,4,0
+610,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+611,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+612,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+613,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+614,35-44,A,15-24K,Unknown,2 Adults Kids,4,2,6,0
+615,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+616,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+617,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+618,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+619,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+620,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+621,45-54,U,35-49K,Unknown,Single Male,1,None/Unknown,2,0
+622,35-44,U,15-24K,Unknown,Single Female,1,None/Unknown,5,0
+623,45-54,A,35-49K,Homeowner,2 Adults Kids,3,1,5,0
+624,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,5,0
+625,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+626,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+627,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+628,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+629,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+630,35-44,A,35-49K,Homeowner,2 Adults Kids,3,1,6,7
+631,65+,A,100-124K,Homeowner,2 Adults Kids,3,1,5,1
+632,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+633,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+634,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+635,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+636,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,4
+637,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+638,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+639,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+640,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+641,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,1
+642,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+643,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+644,65+,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+645,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+646,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+647,35-44,A,50-74K,Renter,2 Adults Kids,4,2,10,4
+648,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+649,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+650,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+651,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+652,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+653,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+654,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+655,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+656,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+657,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+658,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+659,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+660,55-64,A,50-74K,Homeowner,Unknown,2,None/Unknown,9,0
+661,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,6,0
+662,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+663,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+664,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+665,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+666,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+667,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+668,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+669,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+670,55-64,A,35-49K,Unknown,2 Adults Kids,3,1,5,0
+671,35-44,U,35-49K,Homeowner,Single Female,1,None/Unknown,3,0
+672,35-44,U,25-34K,Unknown,2 Adults No Kids,2,None/Unknown,1,0
+673,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+674,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+675,35-44,U,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,4,0
+676,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,14,0
+677,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+678,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+679,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,4
+680,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,3,2
+681,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,3
+682,65+,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+683,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+684,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+685,35-44,A,Under 15K,Unknown,Single Female,2,None/Unknown,2,0
+686,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+687,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,5
+688,35-44,A,125-149K,Homeowner,2 Adults Kids,3,1,3,0
+689,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+690,65+,B,15-24K,Homeowner,Single Female,1,None/Unknown,5,0
+691,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+692,65+,U,35-49K,Homeowner,Single Female,1,None/Unknown,4,3
+693,45-54,U,15-24K,Unknown,2 Adults No Kids,2,None/Unknown,9,0
+694,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+695,35-44,B,35-49K,Unknown,1 Adult Kids,3,2,8,0
+696,35-44,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,2,4
+697,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+698,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+699,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,7,1
+700,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+701,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+702,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,4
+703,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,5
+704,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+705,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+706,45-54,B,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+707,25-34,A,100-124K,Homeowner,2 Adults Kids,5+,3+,9,0
+708,35-44,A,100-124K,Homeowner,2 Adults Kids,4,2,4,0
+709,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,1
+710,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+711,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+712,65+,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,11,10
+713,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+714,55-64,U,15-24K,Unknown,2 Adults Kids,3,1,5,0
+715,55-64,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,3,1
+716,45-54,A,75-99K,Homeowner,2 Adults Kids,5+,3+,1,2
+717,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+718,45-54,A,25-34K,Homeowner,2 Adults Kids,5+,3+,15,5
+719,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+720,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+721,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+722,35-44,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+723,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+724,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+725,45-54,U,25-34K,Unknown,Single Female,1,None/Unknown,6,5
+726,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+727,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+728,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+729,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+730,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+731,45-54,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+732,55-64,A,75-99K,Homeowner,2 Adults Kids,4,2,8,0
+733,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+734,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+735,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+736,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+737,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+738,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+739,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+740,45-54,A,175-199K,Homeowner,Single Female,2,None/Unknown,6,2
+741,65+,U,50-74K,Homeowner,2 Adults Kids,3,1,2,0
+742,35-44,A,15-24K,Renter,1 Adult Kids,4,2,9,0
+743,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+744,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+745,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,2
+746,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+747,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+748,45-54,B,Under 15K,Homeowner,2 Adults Kids,3,1,3,0
+749,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+750,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+751,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+752,35-44,A,75-99K,Renter,Single Female,2,None/Unknown,3,0
+753,45-54,A,75-99K,Homeowner,2 Adults Kids,4,2,0,0
+754,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+755,35-44,U,50-74K,Homeowner,Unknown,1,None/Unknown,7,12
+756,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+757,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+758,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+759,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+760,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+761,25-34,A,125-149K,Homeowner,1 Adult Kids,5+,3+,6,11
+762,35-44,A,125-149K,Renter,Single Female,2,None/Unknown,11,0
+763,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+764,35-44,A,50-74K,Homeowner,2 Adults Kids,5+,3+,1,3
+765,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+766,45-54,A,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,10,1
+767,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+768,35-44,A,50-74K,Renter,Single Female,2,None/Unknown,4,3
+769,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+770,25-34,A,50-74K,Homeowner,2 Adults Kids,5+,3+,0,0
+771,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,9,3
+772,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+773,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+774,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+775,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+776,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+777,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+778,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+779,65+,U,125-149K,Homeowner,2 Adults Kids,3,1,2,0
+780,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+781,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+782,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+783,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+784,45-54,A,100-124K,Homeowner,Single Female,2,None/Unknown,4,0
+785,65+,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+786,19-24,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+787,25-34,B,25-34K,Homeowner,Single Male,1,None/Unknown,3,0
+788,25-34,U,Under 15K,Unknown,1 Adult Kids,2,1,12,10
+789,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+790,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,2,0
+791,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+792,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+793,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,2
+794,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+795,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+796,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+797,25-34,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+798,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+799,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+800,25-34,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,12,0
+801,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+802,65+,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+803,25-34,U,75-99K,Unknown,2 Adults No Kids,2,None/Unknown,3,0
+804,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+805,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,10
+806,35-44,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,9,0
+807,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,5
+808,45-54,U,75-99K,Homeowner,2 Adults Kids,3,1,2,0
+809,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+810,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+811,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+812,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+813,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+814,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+815,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+816,25-34,U,50-74K,Unknown,Single Female,1,None/Unknown,9,0
+817,35-44,A,150-174K,Homeowner,2 Adults Kids,3,1,6,0
+818,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+819,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+820,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+821,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+822,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+823,35-44,A,50-74K,Homeowner,2 Adults Kids,3,1,2,0
+824,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+825,45-54,A,175-199K,Homeowner,2 Adults No Kids,2,None/Unknown,8,13
+826,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+827,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+828,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+829,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+830,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+831,45-54,B,50-74K,Homeowner,1 Adult Kids,3,2,1,0
+832,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+833,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+834,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+835,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+836,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+837,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+838,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+839,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+840,35-44,A,75-99K,Homeowner,2 Adults Kids,5+,3+,5,1
+841,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+842,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+843,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+844,45-54,A,200-249K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+845,19-24,B,50-74K,Homeowner,Single Female,1,None/Unknown,11,3
+846,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+847,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+848,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+849,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+850,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+851,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+852,25-34,U,35-49K,Unknown,2 Adults Kids,4,2,1,0
+853,25-34,B,175-199K,Unknown,Single Female,1,None/Unknown,5,0
+854,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+855,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+856,55-64,B,35-49K,Homeowner,Single Female,1,None/Unknown,6,0
+857,65+,A,35-49K,Homeowner,1 Adult Kids,3,1,5,0
+858,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+859,25-34,U,50-74K,Unknown,Single Female,1,None/Unknown,7,0
+860,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+861,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+862,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+863,45-54,U,15-24K,Unknown,Unknown,1,None/Unknown,3,0
+864,35-44,U,15-24K,Homeowner,Single Female,1,None/Unknown,7,12
+865,35-44,A,75-99K,Homeowner,2 Adults Kids,5+,3+,0,0
+866,45-54,U,15-24K,Unknown,1 Adult Kids,2,1,0,0
+867,45-54,U,75-99K,Homeowner,Unknown,1,None/Unknown,3,6
+868,65+,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+869,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+870,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+871,35-44,A,200-249K,Homeowner,2 Adults Kids,3,1,6,0
+872,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+873,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+874,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+875,25-34,U,25-34K,Unknown,2 Adults Kids,3,1,0,0
+876,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+877,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,10
+878,25-34,U,35-49K,Unknown,1 Adult Kids,3,2,9,2
+879,35-44,B,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+880,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+881,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+882,45-54,U,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,3,0
+883,35-44,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,8,4
+884,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+885,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+886,35-44,A,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+887,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+888,25-34,U,150-174K,Homeowner,2 Adults Kids,3,1,12,12
+889,25-34,A,50-74K,Homeowner,2 Adults Kids,4,2,12,23
+890,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+891,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+892,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+893,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+894,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+895,45-54,U,150-174K,Unknown,Single Male,1,None/Unknown,10,3
+896,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,1
+897,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+898,55-64,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+899,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+900,35-44,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+901,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+902,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+903,35-44,U,35-49K,Unknown,Single Male,1,None/Unknown,3,0
+904,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+905,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+906,55-64,A,Under 15K,Homeowner,Single Female,2,None/Unknown,6,1
+907,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+908,45-54,A,100-124K,Probable Owner,2 Adults Kids,3,1,4,2
+909,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,12,1
+910,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+911,25-34,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,3,2
+912,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+913,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+914,45-54,B,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,0,0
+915,45-54,U,15-24K,Unknown,Single Female,1,None/Unknown,2,0
+916,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+917,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+918,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+919,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+920,45-54,A,35-49K,Homeowner,2 Adults Kids,5+,3+,6,4
+921,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+922,45-54,U,35-49K,Unknown,Unknown,1,None/Unknown,4,0
+923,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+924,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+925,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+926,35-44,U,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,9,0
+927,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+928,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+929,45-54,B,25-34K,Renter,1 Adult Kids,2,1,5,4
+930,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+931,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,29
+932,19-24,U,15-24K,Unknown,2 Adults No Kids,2,None/Unknown,12,0
+933,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+934,45-54,U,Under 15K,Unknown,Single Female,1,None/Unknown,9,1
+935,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+936,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,4
+937,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+938,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+939,45-54,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+940,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+941,19-24,A,200-249K,Unknown,2 Adults No Kids,2,None/Unknown,5,0
+942,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+943,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+944,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+945,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+946,19-24,U,Under 15K,Unknown,Single Female,1,None/Unknown,3,0
+947,65+,B,35-49K,Homeowner,Single Male,1,None/Unknown,7,4
+948,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+949,25-34,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,8,3
+950,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+951,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+952,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+953,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+954,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,2
+955,19-24,U,Under 15K,Unknown,Single Female,1,None/Unknown,7,0
+956,45-54,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,4,1
+957,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+958,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+959,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+960,35-44,A,125-149K,Homeowner,2 Adults Kids,5+,3+,5,0
+961,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+962,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+963,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+964,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+965,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+966,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+967,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+968,35-44,B,35-49K,Renter,1 Adult Kids,2,1,10,1
+969,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+970,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+971,25-34,A,35-49K,Homeowner,2 Adults Kids,3,1,3,0
+972,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,1
+973,35-44,A,50-74K,Homeowner,2 Adults Kids,4,2,9,0
+974,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+975,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+976,25-34,A,200-249K,Homeowner,2 Adults Kids,5+,3+,3,0
+977,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+978,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+979,35-44,B,35-49K,Homeowner,1 Adult Kids,2,1,13,28
+980,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+981,45-54,A,25-34K,Homeowner,Single Female,2,None/Unknown,0,0
+982,45-54,U,35-49K,Unknown,2 Adults Kids,4,2,14,19
+983,45-54,A,35-49K,Homeowner,2 Adults Kids,3,1,6,2
+984,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+985,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+986,25-34,U,35-49K,Unknown,Single Male,1,None/Unknown,2,0
+987,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+988,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,4
+989,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+990,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+991,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+992,45-54,A,35-49K,Homeowner,2 Adults Kids,3,1,0,0
+993,55-64,A,50-74K,Homeowner,1 Adult Kids,5+,3+,8,6
+994,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+995,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+996,55-64,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+997,45-54,U,75-99K,Homeowner,Single Male,1,None/Unknown,10,0
+998,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,1
+999,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1000,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,4
+1001,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,3,0
+1002,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1003,35-44,U,25-34K,Unknown,Single Female,1,None/Unknown,2,0
+1004,25-34,U,15-24K,Unknown,Single Male,1,None/Unknown,5,0
+1005,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,5
+1006,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1007,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1008,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1009,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1010,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1011,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,3
+1012,35-44,A,35-49K,Unknown,Unknown,5+,3+,4,1
+1013,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1014,45-54,A,15-24K,Unknown,2 Adults Kids,4,2,7,0
+1015,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,5,4
+1016,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1017,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+1018,45-54,A,35-49K,Homeowner,2 Adults Kids,5+,3+,5,0
+1019,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1020,45-54,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,5,1
+1021,35-44,A,50-74K,Homeowner,2 Adults Kids,5+,3+,1,0
+1022,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1023,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1024,25-34,A,Under 15K,Homeowner,2 Adults Kids,4,2,7,1
+1025,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1026,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1027,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1028,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1029,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,13,5
+1030,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1031,35-44,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+1032,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1033,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1034,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1035,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1036,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1037,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1038,55-64,U,Under 15K,Probable Renter,Single Male,1,None/Unknown,2,0
+1039,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,3
+1040,25-34,B,100-124K,Unknown,Single Male,1,None/Unknown,7,1
+1041,25-34,U,35-49K,Unknown,Single Male,1,None/Unknown,8,0
+1042,25-34,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+1043,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1044,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1045,25-34,A,Under 15K,Homeowner,Single Male,2,None/Unknown,5,0
+1046,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1047,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1048,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1049,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1050,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1051,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1052,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1053,55-64,A,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+1054,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1055,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1056,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1057,35-44,U,50-74K,Unknown,Single Male,1,None/Unknown,7,0
+1058,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1059,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1060,35-44,B,35-49K,Renter,2 Adults No Kids,2,None/Unknown,9,0
+1061,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1062,65+,U,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+1063,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1064,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,5
+1065,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1066,35-44,U,25-34K,Unknown,2 Adults No Kids,2,None/Unknown,7,4
+1067,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1068,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1069,25-34,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,7,0
+1070,35-44,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+1071,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1072,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1073,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1074,45-54,A,35-49K,Homeowner,2 Adults Kids,4,2,6,4
+1075,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1076,25-34,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1077,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1078,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+1079,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1080,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1081,55-64,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,8,2
+1082,45-54,U,35-49K,Unknown,Single Male,1,None/Unknown,6,0
+1083,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,1
+1084,25-34,U,35-49K,Unknown,2 Adults Kids,3,1,6,0
+1085,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1086,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1087,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1088,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1089,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1090,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1091,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+1092,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1093,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1094,45-54,A,75-99K,Homeowner,2 Adults Kids,5+,3+,8,0
+1095,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1096,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1097,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1098,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,16
+1099,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1100,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1101,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1102,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1103,35-44,A,50-74K,Homeowner,2 Adults Kids,3,1,6,0
+1104,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1105,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1106,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1107,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1108,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1109,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1110,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1111,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,12,0
+1112,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1113,45-54,A,50-74K,Homeowner,2 Adults Kids,3,1,7,5
+1114,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1115,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1116,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1117,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1118,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1119,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1120,35-44,B,Under 15K,Renter,2 Adults Kids,4,2,1,0
+1121,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1122,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1123,55-64,A,15-24K,Unknown,Single Female,2,None/Unknown,4,0
+1124,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1125,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1126,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1127,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1128,25-34,U,75-99K,Unknown,2 Adults Kids,3,1,7,0
+1129,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1130,55-64,U,25-34K,Renter,2 Adults Kids,3,1,6,1
+1131,45-54,B,50-74K,Homeowner,2 Adults Kids,3,1,4,0
+1132,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1133,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1134,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1135,45-54,U,50-74K,Unknown,Unknown,2,1,0,0
+1136,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1137,65+,B,35-49K,Homeowner,Single Male,1,None/Unknown,4,0
+1138,35-44,U,15-24K,Unknown,2 Adults No Kids,2,None/Unknown,6,0
+1139,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1140,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1141,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1142,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,10,1
+1143,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1144,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1145,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1146,35-44,B,35-49K,Homeowner,1 Adult Kids,4,3+,9,12
+1147,19-24,U,25-34K,Unknown,2 Adults No Kids,2,None/Unknown,0,0
+1148,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1149,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1150,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1151,45-54,U,Under 15K,Probable Renter,Single Male,1,None/Unknown,2,0
+1152,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1153,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1154,45-54,A,35-49K,Homeowner,Unknown,2,None/Unknown,5,0
+1155,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1156,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1157,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1158,45-54,U,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+1159,45-54,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+1160,65+,U,35-49K,Homeowner,Single Female,1,None/Unknown,4,0
+1161,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1162,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1163,35-44,U,Under 15K,Unknown,Unknown,1,None/Unknown,6,0
+1164,25-34,U,15-24K,Unknown,Single Male,1,None/Unknown,3,0
+1165,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1166,45-54,A,125-149K,Homeowner,2 Adults Kids,3,1,11,11
+1167,35-44,U,50-74K,Homeowner,2 Adults Kids,4,2,9,2
+1168,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1169,19-24,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+1170,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1171,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1172,25-34,B,50-74K,Unknown,Single Male,1,None/Unknown,4,0
+1173,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1174,25-34,U,Under 15K,Unknown,2 Adults Kids,5+,3+,2,0
+1175,25-34,A,50-74K,Homeowner,Single Female,2,None/Unknown,5,5
+1176,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1177,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1178,45-54,U,15-24K,Unknown,Single Female,1,None/Unknown,8,0
+1179,35-44,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+1180,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1181,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1182,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1183,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1184,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1185,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1186,45-54,A,50-74K,Homeowner,1 Adult Kids,5+,3+,5,0
+1187,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1188,45-54,U,35-49K,Renter,Unknown,1,None/Unknown,3,0
+1189,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1190,25-34,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+1191,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1192,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1193,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1194,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1195,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1196,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1197,35-44,A,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,6,21
+1198,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1199,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1200,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1201,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1202,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1203,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1204,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1205,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1206,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1207,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1208,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1209,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1210,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1211,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1212,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1213,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1214,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1215,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1216,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,11,0
+1217,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1218,45-54,A,35-49K,Homeowner,2 Adults Kids,4,2,1,0
+1219,19-24,A,15-24K,Homeowner,2 Adults Kids,3,1,2,0
+1220,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1221,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1222,45-54,U,15-24K,Homeowner,Single Female,1,None/Unknown,7,0
+1223,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1224,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1225,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1226,25-34,B,35-49K,Homeowner,1 Adult Kids,3,2,7,0
+1227,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1228,45-54,U,100-124K,Unknown,Single Female,1,None/Unknown,6,6
+1229,55-64,A,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,9,6
+1230,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1231,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1232,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1233,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1234,45-54,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+1235,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1236,35-44,U,50-74K,Unknown,2 Adults Kids,3,1,3,0
+1237,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1238,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,2
+1239,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1240,45-54,U,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+1241,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1242,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1243,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1244,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1245,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1246,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1247,35-44,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,5,4
+1248,45-54,U,50-74K,Unknown,1 Adult Kids,2,1,7,1
+1249,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1250,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1251,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1252,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1253,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1254,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1255,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1256,45-54,U,50-74K,Unknown,1 Adult Kids,2,1,10,6
+1257,45-54,U,50-74K,Homeowner,2 Adults Kids,3,1,1,0
+1258,45-54,U,75-99K,Homeowner,Unknown,1,None/Unknown,6,0
+1259,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1260,65+,U,50-74K,Homeowner,Single Male,1,None/Unknown,3,0
+1261,45-54,A,25-34K,Homeowner,Single Female,2,None/Unknown,6,1
+1262,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1263,25-34,B,15-24K,Unknown,Single Male,1,None/Unknown,8,0
+1264,45-54,U,15-24K,Unknown,Single Male,1,None/Unknown,8,0
+1265,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1266,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1267,25-34,U,75-99K,Unknown,Single Female,1,None/Unknown,0,0
+1268,35-44,U,Under 15K,Homeowner,2 Adults Kids,4,2,0,0
+1269,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1270,45-54,U,15-24K,Unknown,Single Female,1,None/Unknown,4,0
+1271,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1272,65+,A,35-49K,Homeowner,Single Female,2,None/Unknown,10,0
+1273,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1274,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1275,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1276,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1277,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1278,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1279,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1280,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1281,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1282,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1283,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1284,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1285,25-34,B,25-34K,Renter,1 Adult Kids,3,2,2,1
+1286,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1287,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,2
+1288,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1289,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1290,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1291,55-64,A,35-49K,Homeowner,Single Male,2,None/Unknown,5,0
+1292,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1293,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1294,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,1
+1295,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1296,65+,A,25-34K,Homeowner,Single Female,2,None/Unknown,4,0
+1297,35-44,U,75-99K,Homeowner,Unknown,1,None/Unknown,4,0
+1298,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1299,35-44,U,15-24K,Renter,2 Adults Kids,4,2,10,6
+1300,45-54,A,50-74K,Homeowner,2 Adults Kids,4,2,1,0
+1301,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1302,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1303,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,1
+1304,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1305,19-24,B,Under 15K,Renter,1 Adult Kids,2,1,7,2
+1306,45-54,U,Under 15K,Unknown,Unknown,1,None/Unknown,6,0
+1307,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1308,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1309,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1310,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1311,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1312,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1313,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1314,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+1315,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1316,55-64,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,6,0
+1317,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1318,65+,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,3,6
+1319,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1320,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1321,19-24,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,4,0
+1322,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1323,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1324,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1325,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1326,45-54,U,Under 15K,Homeowner,Single Male,1,None/Unknown,8,1
+1327,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1328,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1329,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1330,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1331,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1332,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1333,45-54,U,125-149K,Homeowner,2 Adults Kids,4,2,6,8
+1334,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1335,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1336,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+1337,45-54,U,50-74K,Homeowner,2 Adults Kids,4,2,11,4
+1338,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1339,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1340,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1341,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1342,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1343,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1344,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1345,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1346,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1347,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,2
+1348,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1349,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1350,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1351,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1352,35-44,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+1353,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+1354,65+,B,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+1355,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1356,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+1357,55-64,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,4,3
+1358,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1359,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1360,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1361,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1362,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1363,25-34,U,15-24K,Unknown,1 Adult Kids,2,1,3,0
+1364,65+,B,100-124K,Homeowner,Single Female,1,None/Unknown,5,1
+1365,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1366,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1367,35-44,U,75-99K,Homeowner,2 Adults Kids,3,1,7,1
+1368,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1369,25-34,B,Under 15K,Probable Renter,Single Male,1,None/Unknown,2,0
+1370,65+,U,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+1371,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1372,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1373,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1374,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1375,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1376,55-64,U,50-74K,Homeowner,Unknown,1,None/Unknown,6,10
+1377,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1378,25-34,U,100-124K,Unknown,Single Female,1,None/Unknown,12,0
+1379,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,12,0
+1380,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1381,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1382,45-54,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+1383,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1384,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1385,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1386,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1387,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1388,35-44,A,100-124K,Unknown,2 Adults Kids,3,1,10,0
+1389,65+,A,100-124K,Homeowner,Single Female,2,None/Unknown,1,0
+1390,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1391,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,8,1
+1392,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1393,35-44,B,150-174K,Homeowner,Single Female,1,None/Unknown,8,6
+1394,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,5,3
+1395,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1396,65+,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,5,1
+1397,45-54,B,35-49K,Renter,Single Female,1,None/Unknown,7,1
+1398,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1399,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1400,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1401,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1402,55-64,U,15-24K,Unknown,Single Male,1,None/Unknown,2,0
+1403,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1404,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1405,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1406,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1407,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1408,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1409,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1410,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1411,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1412,45-54,A,50-74K,Homeowner,2 Adults Kids,3,1,6,3
+1413,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1414,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1415,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1416,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1417,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,3
+1418,25-34,A,35-49K,Homeowner,2 Adults Kids,3,1,4,0
+1419,35-44,U,35-49K,Unknown,Single Female,1,None/Unknown,4,8
+1420,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1421,35-44,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,8,14
+1422,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1423,45-54,U,15-24K,Unknown,Single Male,1,None/Unknown,3,2
+1424,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1425,19-24,B,50-74K,Unknown,2 Adults Kids,3,1,5,0
+1426,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1427,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1428,55-64,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,4,1
+1429,45-54,B,35-49K,Renter,Single Female,1,None/Unknown,1,1
+1430,35-44,A,35-49K,Homeowner,2 Adults Kids,3,1,11,1
+1431,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1432,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1433,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1434,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1435,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1436,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1437,25-34,A,15-24K,Homeowner,1 Adult Kids,3,1,6,6
+1438,45-54,U,Under 15K,Unknown,Single Female,1,None/Unknown,1,0
+1439,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1440,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1441,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1442,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1443,35-44,U,150-174K,Unknown,2 Adults No Kids,2,None/Unknown,2,0
+1444,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1445,35-44,A,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,9,1
+1446,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1447,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1448,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1449,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1450,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1451,45-54,A,125-149K,Homeowner,1 Adult Kids,5+,3+,7,12
+1452,45-54,A,25-34K,Unknown,2 Adults Kids,3,1,6,0
+1453,45-54,A,125-149K,Homeowner,2 Adults Kids,3,1,13,21
+1454,65+,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+1455,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1456,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1457,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1458,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+1459,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1460,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,1
+1461,35-44,U,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+1462,25-34,A,50-74K,Renter,2 Adults No Kids,2,None/Unknown,6,1
+1463,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,1
+1464,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1465,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1466,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1467,35-44,A,50-74K,Probable Owner,2 Adults Kids,4,2,2,0
+1468,65+,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+1469,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1470,45-54,U,35-49K,Unknown,Single Female,1,None/Unknown,6,0
+1471,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1472,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1473,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1474,35-44,U,50-74K,Homeowner,Unknown,1,None/Unknown,1,0
+1475,25-34,B,50-74K,Homeowner,Single Male,1,None/Unknown,6,13
+1476,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1477,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1478,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1479,45-54,U,15-24K,Probable Renter,Unknown,1,None/Unknown,2,0
+1480,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1481,19-24,U,35-49K,Unknown,Single Male,1,None/Unknown,4,0
+1482,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1483,19-24,U,Under 15K,Unknown,Unknown,1,None/Unknown,4,2
+1484,19-24,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1485,35-44,U,50-74K,Homeowner,Single Male,1,None/Unknown,3,3
+1486,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1487,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1488,25-34,A,50-74K,Probable Owner,Single Female,2,None/Unknown,4,6
+1489,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,11,0
+1490,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1491,65+,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,6,1
+1492,65+,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+1493,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1494,65+,B,25-34K,Unknown,Single Female,1,None/Unknown,4,2
+1495,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1496,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1497,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1498,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1499,55-64,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1500,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1501,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1502,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1503,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1504,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1505,45-54,U,25-34K,Unknown,Single Female,1,None/Unknown,5,3
+1506,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1507,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1508,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,4
+1509,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,5,1
+1510,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1511,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+1512,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1513,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1514,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1515,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1516,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1517,45-54,A,50-74K,Homeowner,2 Adults Kids,4,2,5,0
+1518,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1519,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1520,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1521,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1522,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1523,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1524,45-54,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1525,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1526,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1527,25-34,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,15,0
+1528,35-44,B,125-149K,Unknown,Single Female,1,None/Unknown,9,1
+1529,45-54,U,50-74K,Unknown,Single Male,1,None/Unknown,8,19
+1530,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1531,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1532,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1533,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1534,25-34,A,75-99K,Renter,2 Adults Kids,3,1,12,15
+1535,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1536,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,10,0
+1537,19-24,A,35-49K,Renter,2 Adults Kids,3,1,4,0
+1538,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1539,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1540,45-54,U,15-24K,Unknown,2 Adults Kids,4,2,5,0
+1541,35-44,U,50-74K,Unknown,Unknown,1,None/Unknown,10,6
+1542,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1543,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1544,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1545,45-54,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+1546,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1547,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1548,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1549,45-54,U,15-24K,Homeowner,Unknown,1,None/Unknown,5,0
+1550,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1551,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1552,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1553,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1554,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1555,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1556,45-54,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+1557,25-34,A,100-124K,Renter,1 Adult Kids,4,2,7,0
+1558,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1559,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1560,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1561,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1562,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1563,45-54,A,75-99K,Homeowner,Unknown,3,1,3,0
+1564,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1565,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1566,35-44,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,4,4
+1567,45-54,U,15-24K,Renter,Single Male,1,None/Unknown,2,0
+1568,55-64,B,35-49K,Homeowner,Single Female,1,None/Unknown,5,2
+1569,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1570,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1571,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1572,35-44,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1573,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1574,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1575,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1576,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1577,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1578,45-54,U,15-24K,Unknown,2 Adults No Kids,2,None/Unknown,2,0
+1579,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1580,19-24,B,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,2,0
+1581,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,1
+1582,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1583,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1584,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1585,45-54,B,150-174K,Homeowner,Single Female,1,None/Unknown,7,0
+1586,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1587,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1588,35-44,U,50-74K,Homeowner,Unknown,1,None/Unknown,4,1
+1589,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1590,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,3
+1591,25-34,U,25-34K,Unknown,Single Female,1,None/Unknown,4,28
+1592,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1593,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,1
+1594,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1595,45-54,U,50-74K,Homeowner,Single Male,1,None/Unknown,3,0
+1596,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1597,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1598,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,1
+1599,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1600,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1601,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1602,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,4
+1603,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1604,35-44,U,35-49K,Probable Owner,2 Adults No Kids,2,None/Unknown,3,0
+1605,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1606,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1607,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1608,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1609,45-54,A,125-149K,Homeowner,2 Adults Kids,5+,3+,3,4
+1610,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1611,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1612,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1613,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1614,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1615,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1616,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1617,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1618,35-44,A,75-99K,Homeowner,Single Female,2,None/Unknown,5,8
+1619,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1620,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+1621,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1622,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1623,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1624,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1625,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1626,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1627,25-34,U,35-49K,Unknown,Single Male,1,None/Unknown,2,1
+1628,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1629,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1630,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,3
+1631,19-24,B,Under 15K,Renter,1 Adult Kids,4,3+,7,0
+1632,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1633,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,12,11
+1634,25-34,A,35-49K,Homeowner,2 Adults Kids,5+,3+,4,2
+1635,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1636,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1637,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1638,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1639,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1640,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1641,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1642,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,2
+1643,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1644,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1645,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1646,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1647,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1648,35-44,U,15-24K,Probable Renter,Single Female,1,None/Unknown,7,5
+1649,35-44,B,150-174K,Homeowner,Single Male,1,None/Unknown,0,0
+1650,45-54,A,75-99K,Homeowner,2 Adults Kids,3,1,0,0
+1651,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,7
+1652,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1653,35-44,B,Under 15K,Homeowner,Single Female,1,None/Unknown,10,1
+1654,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1655,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1656,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1657,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1658,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1659,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1660,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1661,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1662,35-44,U,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,11,0
+1663,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1664,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1665,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1666,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1667,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1668,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1669,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1670,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1671,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1672,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1673,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1674,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1675,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,1
+1676,35-44,U,75-99K,Unknown,2 Adults No Kids,2,None/Unknown,6,2
+1677,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,12,5
+1678,45-54,U,75-99K,Unknown,Single Female,1,None/Unknown,4,0
+1679,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1680,25-34,A,15-24K,Homeowner,2 Adults Kids,3,1,0,0
+1681,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1682,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1683,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1684,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1685,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1686,45-54,U,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1687,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,9
+1688,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1689,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,2,0
+1690,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1691,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1692,35-44,U,50-74K,Unknown,Unknown,1,None/Unknown,3,0
+1693,25-34,A,35-49K,Homeowner,2 Adults Kids,3,1,7,2
+1694,35-44,U,15-24K,Probable Renter,Single Female,1,None/Unknown,9,7
+1695,35-44,U,25-34K,Homeowner,Single Male,1,None/Unknown,1,0
+1696,45-54,A,50-74K,Homeowner,2 Adults Kids,3,1,5,0
+1697,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1698,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1699,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1700,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1701,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1702,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1703,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1704,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1705,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1706,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1707,35-44,B,25-34K,Unknown,Single Female,1,None/Unknown,8,1
+1708,45-54,U,25-34K,Unknown,Single Female,1,None/Unknown,3,3
+1709,25-34,A,35-49K,Unknown,2 Adults Kids,3,1,1,0
+1710,35-44,A,150-174K,Homeowner,Single Male,2,None/Unknown,10,4
+1711,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1712,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1713,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1714,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1715,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1716,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1717,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,2
+1718,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1719,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1720,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,8,0
+1721,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1722,45-54,U,15-24K,Unknown,2 Adults No Kids,2,None/Unknown,6,1
+1723,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1724,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1725,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1726,55-64,U,75-99K,Homeowner,Single Female,1,None/Unknown,8,27
+1727,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1728,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1729,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1730,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1731,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1732,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,1
+1733,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1734,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1735,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1736,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1737,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1738,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1739,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1740,19-24,U,250K+,Unknown,Single Female,1,None/Unknown,4,0
+1741,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1742,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1743,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1744,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1745,45-54,A,Under 15K,Unknown,Single Male,2,None/Unknown,6,0
+1746,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1747,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1748,45-54,U,35-49K,Unknown,Single Male,1,None/Unknown,0,0
+1749,55-64,B,35-49K,Homeowner,Single Male,1,None/Unknown,6,0
+1750,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1751,25-34,A,15-24K,Renter,2 Adults Kids,4,2,5,1
+1752,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+1753,45-54,U,35-49K,Homeowner,Unknown,1,None/Unknown,6,2
+1754,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,2
+1755,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1756,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1757,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1758,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1759,35-44,U,35-49K,Unknown,2 Adults Kids,5+,3+,6,1
+1760,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1761,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1762,45-54,A,125-149K,Homeowner,2 Adults Kids,5+,3+,8,5
+1763,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1764,45-54,A,75-99K,Homeowner,2 Adults Kids,4,2,13,9
+1765,45-54,U,35-49K,Unknown,Single Male,1,None/Unknown,1,0
+1766,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1767,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,11,0
+1768,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1769,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1770,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1771,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1772,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1773,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,4
+1774,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1775,45-54,A,75-99K,Homeowner,2 Adults Kids,5+,3+,0,0
+1776,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1777,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1778,25-34,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,8,11
+1779,65+,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+1780,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1781,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1782,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1783,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1784,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1785,25-34,A,35-49K,Homeowner,2 Adults Kids,5+,3+,1,0
+1786,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1787,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1788,35-44,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,6,3
+1789,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1790,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1791,45-54,B,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,3,3
+1792,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1793,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1794,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1795,45-54,U,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,8,14
+1796,19-24,U,35-49K,Unknown,Single Female,1,None/Unknown,2,0
+1797,65+,U,Under 15K,Homeowner,Single Female,1,None/Unknown,5,5
+1798,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1799,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1800,35-44,A,175-199K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1801,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1802,45-54,U,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,3,1
+1803,19-24,A,50-74K,Homeowner,2 Adults Kids,3,1,13,0
+1804,65+,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,8,6
+1805,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1806,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1807,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+1808,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1809,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1810,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1811,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1812,45-54,U,50-74K,Unknown,Single Female,1,None/Unknown,2,0
+1813,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1814,65+,U,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+1815,45-54,U,25-34K,Unknown,2 Adults No Kids,2,None/Unknown,1,0
+1816,19-24,B,Under 15K,Renter,2 Adults Kids,5+,3+,5,0
+1817,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1818,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1819,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1820,45-54,A,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,6,1
+1821,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1822,55-64,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,3,0
+1823,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,8,30
+1824,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1825,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1826,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1827,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1828,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1829,65+,A,75-99K,Homeowner,Single Female,2,None/Unknown,3,0
+1830,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1831,55-64,U,75-99K,Homeowner,Single Male,1,None/Unknown,7,9
+1832,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1833,25-34,U,25-34K,Homeowner,1 Adult Kids,5+,3+,7,0
+1834,45-54,U,125-149K,Homeowner,Unknown,5+,3+,5,0
+1835,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,11,0
+1836,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1837,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1838,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1839,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,2
+1840,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1841,45-54,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1842,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1843,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1844,45-54,A,250K+,Homeowner,2 Adults No Kids,2,None/Unknown,0,0
+1845,45-54,U,175-199K,Unknown,2 Adults Kids,3,1,10,2
+1846,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1847,45-54,U,175-199K,Unknown,Single Female,1,None/Unknown,2,0
+1848,45-54,A,75-99K,Homeowner,Unknown,3,1,4,0
+1849,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1850,65+,A,75-99K,Homeowner,Single Female,2,None/Unknown,3,2
+1851,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1852,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1853,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1854,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,5
+1855,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1856,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,10
+1857,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1858,25-34,B,150-174K,Homeowner,Single Female,1,None/Unknown,2,0
+1859,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1860,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1861,25-34,U,15-24K,Homeowner,2 Adults Kids,4,2,5,0
+1862,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1863,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1864,45-54,U,125-149K,Homeowner,1 Adult Kids,5+,3+,5,4
+1865,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,8,0
+1866,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1867,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1868,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1869,19-24,A,35-49K,Renter,2 Adults No Kids,2,None/Unknown,7,5
+1870,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1871,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1872,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,1
+1873,35-44,U,15-24K,Unknown,Single Male,1,None/Unknown,9,0
+1874,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1875,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1876,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1877,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1878,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1879,65+,A,35-49K,Unknown,Single Male,2,None/Unknown,3,0
+1880,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1881,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1882,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1883,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1884,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1885,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1886,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1887,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1888,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1889,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1890,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1891,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1892,35-44,A,35-49K,Homeowner,2 Adults Kids,3,1,7,0
+1893,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1894,35-44,A,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+1895,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1896,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,1,0
+1897,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1898,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1899,25-34,A,25-34K,Homeowner,2 Adults Kids,3,1,12,10
+1900,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1901,45-54,U,35-49K,Homeowner,2 Adults Kids,3,1,10,0
+1902,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1903,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1904,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1905,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1906,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1907,25-34,B,50-74K,Unknown,Single Male,1,None/Unknown,9,3
+1908,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1909,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1910,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1911,35-44,A,50-74K,Unknown,Single Male,2,None/Unknown,3,0
+1912,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1913,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1914,55-64,B,75-99K,Homeowner,Single Female,1,None/Unknown,7,0
+1915,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1916,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1917,65+,U,15-24K,Unknown,Single Female,1,None/Unknown,14,7
+1918,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1919,35-44,A,35-49K,Homeowner,1 Adult Kids,5+,3+,7,0
+1920,55-64,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+1921,35-44,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,2,3
+1922,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+1923,19-24,B,35-49K,Renter,Single Female,1,None/Unknown,6,7
+1924,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1925,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1926,25-34,U,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,0,0
+1927,19-24,U,Under 15K,Unknown,Unknown,1,None/Unknown,4,0
+1928,35-44,B,75-99K,Homeowner,2 Adults Kids,3,1,5,1
+1929,35-44,B,25-34K,Homeowner,Single Male,1,None/Unknown,5,0
+1930,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1931,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,3,0
+1932,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1933,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1934,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1935,55-64,A,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,6,9
+1936,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,1
+1937,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,6,17
+1938,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1939,35-44,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+1940,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1941,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1942,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1943,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,11,0
+1944,25-34,U,125-149K,Homeowner,2 Adults Kids,4,2,12,10
+1945,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1946,25-34,U,75-99K,Unknown,Single Male,1,None/Unknown,2,0
+1947,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,5
+1948,35-44,U,50-74K,Homeowner,Single Female,1,None/Unknown,1,0
+1949,45-54,U,Under 15K,Unknown,Single Female,1,None/Unknown,1,0
+1950,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1951,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1952,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1953,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,2,0
+1954,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+1955,25-34,U,35-49K,Unknown,Single Male,1,None/Unknown,11,0
+1956,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1957,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,6
+1958,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1959,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,1
+1960,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1961,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1962,65+,U,25-34K,Unknown,2 Adults No Kids,2,None/Unknown,2,0
+1963,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,4
+1964,65+,U,Under 15K,Renter,Single Male,1,None/Unknown,1,0
+1965,25-34,A,50-74K,Homeowner,2 Adults Kids,3,1,7,4
+1966,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+1967,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1968,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1969,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1970,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1971,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1972,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+1973,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1974,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1975,35-44,B,75-99K,Renter,Single Male,1,None/Unknown,14,6
+1976,25-34,A,50-74K,Homeowner,2 Adults Kids,5+,3+,7,0
+1977,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1978,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+1979,45-54,U,150-174K,Unknown,2 Adults Kids,3,1,3,0
+1980,55-64,A,50-74K,Homeowner,Single Female,2,None/Unknown,1,0
+1981,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1982,25-34,U,100-124K,Unknown,Single Male,1,None/Unknown,2,0
+1983,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1984,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1985,25-34,U,50-74K,Unknown,Unknown,5+,3+,12,3
+1986,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1987,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1988,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1989,65+,U,15-24K,Homeowner,Single Female,1,None/Unknown,3,8
+1990,35-44,A,125-149K,Homeowner,2 Adults Kids,5+,3+,3,10
+1991,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1992,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1993,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+1994,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1995,25-34,B,25-34K,Unknown,1 Adult Kids,3,2,11,7
+1996,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+1997,25-34,U,50-74K,Unknown,Single Male,1,None/Unknown,4,0
+1998,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+1999,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2000,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2001,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2002,35-44,U,35-49K,Homeowner,Single Female,1,None/Unknown,1,0
+2003,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2004,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,10,16
+2005,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2006,45-54,U,Under 15K,Unknown,Single Male,1,None/Unknown,5,1
+2007,45-54,A,50-74K,Homeowner,2 Adults Kids,3,1,10,23
+2008,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2009,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2010,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2011,45-54,U,75-99K,Homeowner,Single Male,1,None/Unknown,3,2
+2012,45-54,A,25-34K,Renter,Single Male,2,None/Unknown,6,0
+2013,19-24,U,25-34K,Unknown,Single Female,1,None/Unknown,2,0
+2014,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2015,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2016,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2017,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+2018,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,3,0
+2019,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,9
+2020,35-44,A,100-124K,Unknown,2 Adults Kids,5+,3+,6,0
+2021,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2022,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2023,45-54,U,35-49K,Homeowner,2 Adults Kids,3,1,0,0
+2024,25-34,B,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,5,1
+2025,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2026,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2027,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2028,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2029,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2030,35-44,B,75-99K,Homeowner,Single Female,1,None/Unknown,5,0
+2031,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2032,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2033,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2034,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2035,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2036,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2037,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2038,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2039,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2040,25-34,U,25-34K,Homeowner,Single Male,1,None/Unknown,0,0
+2041,35-44,B,35-49K,Renter,2 Adults No Kids,2,None/Unknown,3,1
+2042,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,5
+2043,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2044,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2045,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2046,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2047,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2048,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2049,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2050,35-44,A,25-34K,Homeowner,2 Adults Kids,5+,3+,5,0
+2051,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2052,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2053,45-54,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+2054,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2055,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2056,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2057,35-44,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,2,1
+2058,25-34,B,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+2059,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2060,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2061,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2062,25-34,U,25-34K,Unknown,2 Adults No Kids,2,None/Unknown,6,7
+2063,55-64,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+2064,19-24,U,50-74K,Unknown,Single Female,1,None/Unknown,3,2
+2065,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2066,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,1
+2067,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2068,55-64,A,50-74K,Homeowner,Single Female,2,None/Unknown,4,0
+2069,35-44,U,15-24K,Unknown,Single Female,1,None/Unknown,3,0
+2070,45-54,U,50-74K,Unknown,Unknown,1,None/Unknown,7,0
+2071,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2072,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2073,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2074,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2075,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2076,25-34,A,100-124K,Homeowner,2 Adults Kids,3,1,10,0
+2077,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2078,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2079,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+2080,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,3
+2081,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2082,45-54,A,Under 15K,Homeowner,2 Adults Kids,3,1,5,3
+2083,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,1
+2084,55-64,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,3,2
+2085,35-44,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,8,8
+2086,45-54,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+2087,45-54,B,100-124K,Homeowner,Unknown,1,None/Unknown,7,6
+2088,25-34,U,35-49K,Unknown,Single Female,1,None/Unknown,10,2
+2089,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2090,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2091,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2092,35-44,A,Under 15K,Homeowner,1 Adult Kids,3,1,3,0
+2093,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2094,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,2,3
+2095,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+2096,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2097,35-44,A,15-24K,Homeowner,2 Adults Kids,5+,3+,6,0
+2098,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2099,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2100,65+,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,4,15
+2101,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2102,55-64,A,175-199K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+2103,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2104,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2105,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2106,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2107,35-44,A,75-99K,Homeowner,2 Adults Kids,5+,3+,4,0
+2108,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2109,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2110,35-44,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,11,0
+2111,45-54,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,5,1
+2112,45-54,A,35-49K,Homeowner,2 Adults Kids,5+,3+,7,4
+2113,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2114,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2115,35-44,A,150-174K,Homeowner,2 Adults Kids,5+,3+,9,2
+2116,35-44,A,75-99K,Homeowner,2 Adults Kids,5+,3+,7,0
+2117,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,1
+2118,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2119,25-34,U,50-74K,Homeowner,Single Male,1,None/Unknown,0,0
+2120,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2121,55-64,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+2122,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2123,45-54,U,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,3,10
+2124,25-34,A,50-74K,Homeowner,2 Adults Kids,4,2,8,20
+2125,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2126,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2127,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2128,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2129,25-34,U,35-49K,Unknown,1 Adult Kids,2,1,8,0
+2130,25-34,B,50-74K,Homeowner,Single Female,1,None/Unknown,3,15
+2131,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2132,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2133,55-64,A,100-124K,Unknown,2 Adults No Kids,2,None/Unknown,7,0
+2134,35-44,U,35-49K,Unknown,Single Female,1,None/Unknown,9,1
+2135,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2136,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2137,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2138,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2139,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+2140,65+,A,15-24K,Homeowner,2 Adults No Kids,2,None/Unknown,0,0
+2141,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+2142,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2143,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2144,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2145,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2146,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2147,25-34,A,75-99K,Homeowner,2 Adults Kids,3,1,4,9
+2148,55-64,A,35-49K,Homeowner,2 Adults Kids,4,2,5,2
+2149,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2150,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2151,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2152,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2153,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2154,45-54,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+2155,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2156,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,6,1
+2157,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2158,25-34,B,50-74K,Probable Renter,Single Female,1,None/Unknown,1,6
+2159,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2160,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2161,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2162,45-54,U,75-99K,Homeowner,Unknown,1,None/Unknown,7,1
+2163,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2164,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2165,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2166,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2167,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+2168,35-44,U,50-74K,Unknown,Single Female,1,None/Unknown,7,5
+2169,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2170,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,0
+2171,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,1
+2172,25-34,A,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,0,0
+2173,25-34,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,1,0
+2174,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2175,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2176,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2177,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2178,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,12,0
+2179,45-54,A,35-49K,Homeowner,2 Adults Kids,3,1,1,0
+2180,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2181,55-64,A,100-124K,Homeowner,2 Adults Kids,3,1,1,0
+2182,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+2183,65+,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+2184,25-34,U,50-74K,Unknown,Single Female,1,None/Unknown,5,0
+2185,25-34,U,125-149K,Homeowner,2 Adults Kids,4,2,12,3
+2186,35-44,U,25-34K,Unknown,Single Female,1,None/Unknown,5,0
+2187,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2188,65+,B,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+2189,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2190,35-44,A,50-74K,Homeowner,2 Adults Kids,4,2,8,0
+2191,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2192,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2193,25-34,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,10,0
+2194,55-64,B,25-34K,Homeowner,Single Male,1,None/Unknown,12,0
+2195,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2196,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2197,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2198,35-44,B,25-34K,Unknown,Single Female,1,None/Unknown,4,0
+2199,19-24,U,50-74K,Unknown,2 Adults Kids,3,1,8,13
+2200,45-54,U,Under 15K,Unknown,Single Male,1,None/Unknown,11,20
+2201,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2202,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2203,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+2204,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2205,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2206,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2207,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+2208,35-44,U,50-74K,Unknown,1 Adult Kids,3,2,10,0
+2209,25-34,A,35-49K,Renter,2 Adults Kids,5+,3+,6,0
+2210,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2211,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2212,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2213,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,2
+2214,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2215,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2216,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2217,35-44,B,15-24K,Unknown,Single Female,1,None/Unknown,7,2
+2218,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2219,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2220,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2221,65+,B,35-49K,Homeowner,Single Male,1,None/Unknown,4,0
+2222,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,1
+2223,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2224,19-24,B,250K+,Homeowner,Single Male,1,None/Unknown,8,0
+2225,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2226,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,0
+2227,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2228,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2229,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2230,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2231,35-44,A,200-249K,Homeowner,2 Adults No Kids,2,None/Unknown,3,4
+2232,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2233,25-34,B,150-174K,Homeowner,Single Male,1,None/Unknown,11,11
+2234,65+,A,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,4,3
+2235,45-54,U,175-199K,Homeowner,2 Adults Kids,3,1,5,0
+2236,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2237,45-54,U,50-74K,Homeowner,Single Female,1,None/Unknown,6,9
+2238,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2239,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2240,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,10
+2241,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2242,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2243,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+2244,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,1
+2245,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2246,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2247,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2248,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2249,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2250,35-44,U,75-99K,Unknown,Unknown,1,None/Unknown,1,0
+2251,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2252,45-54,A,50-74K,Homeowner,2 Adults Kids,4,2,1,0
+2253,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2254,19-24,U,35-49K,Unknown,Single Male,1,None/Unknown,2,0
+2255,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2256,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2257,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2258,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2259,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2260,45-54,U,25-34K,Homeowner,Single Female,1,None/Unknown,4,4
+2261,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,0
+2262,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+2263,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+2264,45-54,A,250K+,Homeowner,2 Adults No Kids,2,None/Unknown,9,1
+2265,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2266,25-34,B,35-49K,Homeowner,Single Male,1,None/Unknown,7,0
+2267,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2268,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2269,55-64,A,35-49K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+2270,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,1
+2271,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2272,65+,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,0,0
+2273,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2274,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2275,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,3
+2276,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2277,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+2278,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2279,25-34,U,50-74K,Unknown,2 Adults No Kids,2,None/Unknown,2,0
+2280,35-44,U,15-24K,Homeowner,2 Adults Kids,3,1,13,13
+2281,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2282,55-64,B,175-199K,Homeowner,Single Female,1,None/Unknown,2,1
+2283,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2284,45-54,A,250K+,Homeowner,2 Adults No Kids,2,None/Unknown,10,2
+2285,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2286,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2287,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2288,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2289,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2290,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2291,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2292,45-54,A,35-49K,Renter,2 Adults Kids,5+,3+,0,0
+2293,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2294,45-54,B,25-34K,Renter,2 Adults Kids,4,2,6,0
+2295,35-44,B,35-49K,Renter,Single Male,1,None/Unknown,9,0
+2296,35-44,U,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+2297,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2298,65+,A,50-74K,Probable Renter,Single Female,2,None/Unknown,2,0
+2299,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2300,45-54,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,7,0
+2301,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2302,35-44,A,35-49K,Homeowner,1 Adult Kids,3,1,2,0
+2303,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2304,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2305,45-54,B,50-74K,Homeowner,Single Female,1,None/Unknown,9,15
+2306,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2307,45-54,A,75-99K,Homeowner,2 Adults Kids,3,1,9,0
+2308,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2309,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2310,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2311,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2312,45-54,A,250K+,Homeowner,2 Adults No Kids,2,None/Unknown,8,0
+2313,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2314,45-54,A,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,4,3
+2315,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2316,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2317,35-44,A,50-74K,Homeowner,2 Adults Kids,5+,3+,17,10
+2318,19-24,U,Under 15K,Unknown,Single Female,1,None/Unknown,13,0
+2319,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2320,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2321,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2322,45-54,U,175-199K,Homeowner,Single Male,1,None/Unknown,10,3
+2323,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2324,35-44,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,9,5
+2325,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2326,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2327,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2328,45-54,U,250K+,Homeowner,2 Adults No Kids,2,None/Unknown,11,0
+2329,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2330,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,6,3
+2331,35-44,A,35-49K,Homeowner,2 Adults Kids,5+,3+,8,3
+2332,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2333,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2334,35-44,U,50-74K,Homeowner,Unknown,1,None/Unknown,12,2
+2335,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2336,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2337,65+,U,Under 15K,Homeowner,1 Adult Kids,3,2,9,0
+2338,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2339,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2340,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2341,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,12,2
+2342,55-64,U,100-124K,Homeowner,Unknown,1,None/Unknown,2,2
+2343,19-24,U,50-74K,Unknown,Single Male,1,None/Unknown,5,0
+2344,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2345,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2346,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2347,45-54,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,1,1
+2348,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2349,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2350,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2351,45-54,A,75-99K,Homeowner,2 Adults No Kids,2,None/Unknown,10,12
+2352,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2353,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2354,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2355,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2356,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2357,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2358,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2359,45-54,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,4,0
+2360,25-34,B,50-74K,Homeowner,Unknown,1,None/Unknown,10,0
+2361,25-34,U,35-49K,Unknown,2 Adults No Kids,2,None/Unknown,7,0
+2362,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2363,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2364,45-54,A,25-34K,Renter,2 Adults No Kids,2,None/Unknown,3,2
+2365,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2366,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,9
+2367,45-54,U,Under 15K,Unknown,2 Adults No Kids,2,None/Unknown,7,0
+2368,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2369,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2370,25-34,A,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,5,8
+2371,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2372,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2373,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2374,45-54,U,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,6,7
+2375,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,9
+2376,45-54,U,35-49K,Unknown,Single Female,1,None/Unknown,3,0
+2377,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2378,25-34,A,50-74K,Unknown,2 Adults Kids,5+,3+,9,3
+2379,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2380,45-54,U,50-74K,Homeowner,Unknown,1,None/Unknown,6,19
+2381,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2382,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2383,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2384,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2385,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2386,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2387,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2388,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2389,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2390,25-34,A,50-74K,Unknown,Single Female,2,None/Unknown,2,0
+2391,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2392,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2393,35-44,U,75-99K,Homeowner,Single Male,1,None/Unknown,3,0
+2394,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2395,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,10,0
+2396,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2397,65+,B,125-149K,Unknown,2 Adults No Kids,2,None/Unknown,0,0
+2398,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,1
+2399,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2400,35-44,A,25-34K,Homeowner,2 Adults Kids,3,1,6,23
+2401,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2402,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2403,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2404,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2405,25-34,U,15-24K,Unknown,Single Female,1,None/Unknown,3,0
+2406,25-34,A,125-149K,Homeowner,2 Adults Kids,3,1,6,2
+2407,45-54,A,100-124K,Homeowner,2 Adults No Kids,2,None/Unknown,6,9
+2408,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2409,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2410,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2411,65+,A,Under 15K,Homeowner,2 Adults No Kids,2,None/Unknown,2,0
+2412,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,0
+2413,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2414,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2415,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2416,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2417,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2418,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2419,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2420,45-54,U,15-24K,Unknown,2 Adults Kids,3,1,5,1
+2421,45-54,A,150-174K,Homeowner,2 Adults Kids,5+,3+,9,7
+2422,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2423,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2424,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,0
+2425,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2426,19-24,U,Under 15K,Probable Renter,Single Female,1,None/Unknown,3,0
+2427,35-44,A,50-74K,Homeowner,2 Adults Kids,3,1,12,8
+2428,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2429,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2430,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,2
+2431,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2432,19-24,U,35-49K,Unknown,Single Female,1,None/Unknown,11,0
+2433,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2434,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2435,45-54,U,50-74K,Homeowner,1 Adult Kids,5+,3+,0,0
+2436,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2437,35-44,A,125-149K,Homeowner,2 Adults Kids,5+,3+,4,0
+2438,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2439,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2440,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2441,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,4
+2442,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2443,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,6,3
+2444,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2445,45-54,U,35-49K,Unknown,Unknown,1,None/Unknown,9,0
+2446,35-44,U,125-149K,Homeowner,2 Adults No Kids,2,None/Unknown,5,0
+2447,35-44,A,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,3,0
+2448,45-54,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,10,10
+2449,35-44,A,175-199K,Homeowner,2 Adults Kids,5+,3+,0,0
+2450,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2451,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,23
+2452,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,7,0
+2453,45-54,B,50-74K,Homeowner,Single Female,1,None/Unknown,5,0
+2454,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2455,45-54,B,25-34K,Homeowner,2 Adults No Kids,2,None/Unknown,7,2
+2456,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2457,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,1
+2458,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2459,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,15,0
+2460,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2461,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2462,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,9,9
+2463,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2464,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2465,65+,A,15-24K,Homeowner,Single Female,2,None/Unknown,0,0
+2466,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,0
+2467,35-44,A,75-99K,Homeowner,2 Adults Kids,3,1,12,5
+2468,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2469,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2470,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2471,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2472,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2473,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2474,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2475,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,2
+2476,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2477,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2478,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,4
+2479,25-34,U,150-174K,Homeowner,2 Adults No Kids,2,None/Unknown,11,0
+2480,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2481,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,4,3
+2482,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2483,45-54,B,75-99K,Homeowner,Single Male,1,None/Unknown,1,0
+2484,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,5,0
+2485,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,3,0
+2486,35-44,B,25-34K,Unknown,Single Male,1,None/Unknown,4,0
+2487,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2488,45-54,B,35-49K,Homeowner,Single Female,1,None/Unknown,9,11
+2489,35-44,A,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,16,28
+2490,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2491,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2492,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,1,0
+2493,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,2,0
+2494,35-44,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,2,5
+2495,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+2496,45-54,A,75-99K,Homeowner,Unknown,3,1,5,11
+2497,45-54,U,35-49K,Unknown,Single Male,1,None/Unknown,3,0
+2498,25-34,U,50-74K,Homeowner,2 Adults No Kids,2,None/Unknown,6,0
+2499,25-34,U,Under 15K,Unknown,2 Adults Kids,3,1,2,0
+2500,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,8,3
