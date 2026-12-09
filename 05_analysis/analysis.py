@@ -5,6 +5,9 @@ import matplotlib.pyplot as plt
 con = sqlite3.connect("03_warehouse/dunnhumby_dw.db")
 
 # ---------- 1. Monthly sales and active households (is the growth real?) ----------
+# Note: this section uses ALL data on purpose, to show the warm-up effect (Jan-Apr 2024)
+# and the incomplete Dec 2025. Sections 2-5 use v_sales_window (May 2024 - Nov 2025),
+# like the KPIs and the dashboards.
 monthly = pd.read_sql_query("""
 SELECT d.year, d.month,
        SUM(f.sales_value) AS sales,
@@ -39,7 +42,7 @@ plt.close()
 # ---------- 2. Top departments ----------
 dept = pd.read_sql_query("""
 SELECT p.department, SUM(f.sales_value) AS sales
-FROM Fact_Sales f
+FROM v_sales_window f
 JOIN Dim_Product p ON f.product_id = p.product_id
 GROUP BY p.department
 ORDER BY sales DESC
@@ -60,7 +63,7 @@ plt.close()
 # ---------- 3. Basket value distribution ----------
 baskets = pd.read_sql_query("""
 SELECT basket_id, SUM(sales_value) AS basket_value
-FROM Fact_Sales
+FROM v_sales_window
 GROUP BY basket_id
 """, con)
 print(baskets["basket_value"].describe())
@@ -76,7 +79,7 @@ plt.close()
 # ---------- 4. Sales by part of the day ----------
 parts = pd.read_sql_query("""
 SELECT t.day_part, SUM(f.sales_value) AS sales
-FROM Fact_Sales f
+FROM v_sales_window f
 JOIN Dim_Time t ON f.time_key = t.time_key
 GROUP BY t.day_part
 """, con)
@@ -88,7 +91,7 @@ income = pd.read_sql_query("""
 SELECT h.income_desc,
        COUNT(DISTINCT h.household_key) AS households,
        SUM(f.sales_value) AS sales
-FROM Fact_Sales f
+FROM v_sales_window f
 JOIN Dim_Household h ON f.household_key = h.household_key
 WHERE h.income_desc <> 'Unknown'
 GROUP BY h.income_desc
@@ -98,6 +101,7 @@ print(income)
 income.to_csv("05_analysis/spending_by_income.csv", index=False)
 
 # ---------- 6. Household features (RFM) for the mining phase ----------
+# Uses all data (full period), so the clusters stay the same.
 features = pd.read_sql_query("""
 SELECT household_key,
        MAX(date_key) AS last_day,
