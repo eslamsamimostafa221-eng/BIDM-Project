@@ -1,0 +1,4 @@
+cluster,recency,frequency,monetary,avg_basket,discount_share,coupons_used,households,share_percent,total_sales
+0,10.35,110.87,3043.6,32.49,0.18,0.08,1562,62.7,4754110.0
+1,68.91,21.57,416.89,24.25,0.19,0.0,603,24.2,251387.0
+2,5.84,179.44,6740.08,43.4,0.2,6.73,326,13.1,2197265.0
