@@ -1,41 +1,78 @@
-# مشروع BIDM
+# BIDM Project: Dunnhumby Retail Analytics
 
-**فكرة المشروع:** (اكتبوها هنا)
+Business Intelligence and Data Mining project on the dunnhumby "The Complete Journey" dataset.
+It covers a data warehouse, OLAP, Python analysis, data mining and two dashboards.
 
-## الفريق
+## Main results
 
-| # | الاسم | المسؤولية |
-|---|---|---|
-| 1 |  | قائد الفريق + GitHub |
-| 2 |  | المشكلة والـ KPIs + التقرير |
-| 3 |  | تصميم الـ Schema |
-| 4 |  | الـ ETL والتنظيف |
-| 5 |  | OLAP والسيرفر |
-| 6 |  | التحليل بـ Python |
-| 7 |  | Data Mining 1 |
-| 8 |  | Data Mining 2 |
-| 9 |  | لوحة Python |
-| 10 |  | لوحة Power BI |
+Analysis window: 1 May 2024 to 30 November 2025.
 
-## الفولدرات
+| KPI | Value |
+| --- | --- |
+| Total sales | 7,202,761.93 |
+| Average basket value | 29.44 |
+| Purchase frequency | 98.23 |
+| Coupon redemption rate | 27.40% |
+| Discount rate | 17.53% |
+| Active households | 2,491 |
 
-- `01_business`: المشكلة، أصحاب المصلحة، أهداف التحليل، والـ KPIs.
-- `02_data/raw`: البيانات الأصلية من غير أي تعديل.
-- `02_data/cleaned`: البيانات بعد التنظيف.
-- `03_warehouse/schema`: رسمة الـ Star أو Snowflake Schema ووصف الجداول.
-- `03_warehouse/etl`: ملفات سحب وتنظيف وتحميل البيانات.
-- `04_olap`: العمليات الخمسة (Slice, Dice, Roll-Up, Drill-Down, Pivot) ونوع السيرفر وسبب اختياره.
-- `05_analysis`: التحليل الاستكشافي والإحصائي بـ Python.
-- `06_mining`: تكنيكات الـ Data Mining وسبب اختيارها ومقاييس الجودة.
-- `07_dashboards/python`: لوحة التحكم بـ Python.
-- `07_dashboards/powerbi`: ملف Power BI (.pbix). فرد واحد بس يعدل فيه.
-- `08_insights`: النتائج والتوصيات.
-- `docs/report`: تقرير المشروع (المراحل السبعة).
-- `docs/presentation`: ملفات العرض الحي.
+K-Means found three household segments: Loyal high spenders (13.1% of households, 30.5% of sales),
+Regular (62.7%, 66.0%) and Drifting (24.2%, 3.5%).
+The full explanation is in the Project Documentation Report.
 
-## قواعد الشغل
+## Folder structure
 
-- ممنوع الرفع على `main` مباشرة: Branch ثم Pull Request ثم مراجعة.
-- اعمل Pull قبل ما تبدأ.
-- الملفات الأكبر من 100MB تتحط على Drive واللينك هنا.
-- ممنوع رفع باسوردات.
+| Folder | Content |
+| --- | --- |
+| `01_business` | Business problem and KPI definitions |
+| `02_data` | Raw data (`raw/`) and cleaned data (`cleaned/`) |
+| `03_warehouse` | SQLite warehouse and ETL scripts (`etl/`) |
+| `04_olap` | `olap.py` and its results |
+| `05_analysis` | `kpis.py` and `analysis.py` |
+| `06_mining` | `technique_1` (K-Means) and `technique_2` (association rules) |
+| `07_dashboards` | Streamlit app and Power BI reports |
+| `08_insights` | Business insights |
+
+## How to run
+
+Install the packages:
+
+```
+pip install pandas numpy matplotlib scikit-learn streamlit plotly
+```
+
+Put the raw dunnhumby CSV files in `02_data/raw/`, then run these from the project root, in this order:
+
+```
+python 03_warehouse/etl/dim_time.py
+python 03_warehouse/etl/build_tables.py
+python 03_warehouse/etl/load_dw.py
+python 03_warehouse/etl/add_flags.py
+python 06_mining/technique_1/clustering.py
+python 03_warehouse/etl/add_extras.py
+python 04_olap/olap.py
+python 05_analysis/kpis.py
+python 05_analysis/analysis.py
+python 06_mining/technique_2/association_rules.py
+```
+
+Clustering runs before `add_extras.py` because that script writes the segments into the warehouse.
+
+Start the Python dashboard:
+
+```
+streamlit run 07_dashboards/streamlit/app.py
+```
+
+## Power BI
+
+The reports are in `07_dashboards/powerbi/`:
+
+- `bidm_dashboard_warehouse.pbix` connects to the warehouse through an ODBC driver for SQLite.
+- `bidm_dashboard.pbix` uses an imported copy of the data. Its figures differ from the warehouse by less than 0.5%.
+
+## Notes
+
+- The database file `03_warehouse/dunnhumby_dw.db` is not in this repository because of its size.
+  It is delivered separately. Without it, rebuild it with the ETL scripts above.
+- The dataset has day numbers, not dates. We assumed day 1 is 2024-01-01.
