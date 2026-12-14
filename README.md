@@ -237,6 +237,11 @@ The raw data has day numbers, not dates. We assumed day 1 is 2024-01-01.
 ## Team
 
 <!-- Add team member names and roles here -->
-1. Name <br/>
-2. Name <br/>
-3. Name <br/>
+1. Islam Samir Mostafa <br/>
+2. Ahmed Mohamed Ibrahim Shabat <br/>
+3. Mohamed Sami Mohamed <br/>
+4. Mohamed Ezzat Ali <br/>
+5. Moez El-Din Ahmed Mohamed <br/>
+6. Ali Mohamed Ali <br/>
+7. Abdelrahman Ahmed Nour El-Din <br/>
+8. Nagah Mohamed Nagah <br/>
