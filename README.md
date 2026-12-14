@@ -115,6 +115,9 @@ Raw CSV files  ->  ETL (clean, load, flag)  ->  SQLite warehouse  ->  OLAP / Ana
 
 The dunnhumby "The Complete Journey" dataset covers about 2,500 households.
 
+- **Source:** [Dunnhumby – The Complete Journey (Kaggle)](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey)
+- **Download (Drive):** https://drive.google.com/drive/folders/1JP2fnwrEF_DO3mQEKJ8erlkczrb6y-5b?usp=sharing
+
 | Table in the warehouse | Rows | Content |
 | --- | --- | --- |
 | `Fact_Sales` | 2,576,815 | One product line in a basket: sales value and discounts |
@@ -185,7 +188,7 @@ The raw data has day numbers, not dates. We assumed day 1 is 2024-01-01.
    .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
    pip install pandas numpy matplotlib scikit-learn streamlit plotly
    ```
-2. Put the raw dunnhumby CSV files in `02_data/raw/`.
+2. Download the raw dunnhumby CSV files (see [Dataset](#dataset)) and put them in `02_data/raw/`.
 3. Build the warehouse and run the analysis. Run these from the project root, in this order:
    ```bash
    python 03_warehouse/etl/dim_time.py
@@ -204,6 +207,7 @@ The raw data has day numbers, not dates. We assumed day 1 is 2024-01-01.
    ```bash
    streamlit run 07_dashboards/streamlit/app.py
    ```
+   Then open **http://localhost:8501/** in your browser.
 5. Power BI: open the `.pbix` file in `07_dashboards/powerbi/`.
    - `bidm_dashboard_warehouse.pbix` connects to the warehouse through an ODBC driver for SQLite.
      Install the SQLite ODBC driver, create a data source for `03_warehouse/dunnhumby_dw.db`, then refresh.
